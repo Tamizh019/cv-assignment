@@ -1,0 +1,120 @@
+{
+  "total_ground_truth_instances": 246,
+  "detected_instances": 240,
+  "missed_detections": 6,
+  "detection_recall": 0.9756,
+  "wrong_posture_labels_on_detected": 75,
+  "posture_accuracy_on_detected": 0.6875,
+  "end_to_end_accuracy": 0.6707,
+  "unknown_predictions_total_video": 657,
+  "unknown_rate_total_video": 0.1374,
+  "labels": [
+    "Standing",
+    "Sitting",
+    "Lying down",
+    "Bending",
+    "Squatting / Crouching",
+    "Unknown"
+  ],
+  "classification_report": {
+    "Standing": {
+      "precision": 0.6865671641791045,
+      "recall": 0.7796610169491526,
+      "f1-score": 0.7301587301587301,
+      "support": 59.0
+    },
+    "Sitting": {
+      "precision": 0.9107142857142857,
+      "recall": 0.5151515151515151,
+      "f1-score": 0.6580645161290323,
+      "support": 99.0
+    },
+    "Lying down": {
+      "precision": 0.8974358974358975,
+      "recall": 0.7608695652173914,
+      "f1-score": 0.8235294117647058,
+      "support": 46.0
+    },
+    "Bending": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 4.0
+    },
+    "Squatting / Crouching": {
+      "precision": 0.10256410256410256,
+      "recall": 0.8,
+      "f1-score": 0.18181818181818182,
+      "support": 5.0
+    },
+    "Unknown": {
+      "precision": 0.7714285714285715,
+      "recall": 1.0,
+      "f1-score": 0.8709677419354839,
+      "support": 27.0
+    },
+    "accuracy": 0.6875,
+    "macro avg": {
+      "precision": 0.6447850035536603,
+      "recall": 0.7259470162196765,
+      "f1-score": 0.6274230969676889,
+      "support": 240.0
+    },
+    "weighted avg": {
+      "precision": 0.8137150841488529,
+      "recall": 0.6875,
+      "f1-score": 0.7188971877444364,
+      "support": 240.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      46,
+      0,
+      0,
+      0,
+      11,
+      2
+    ],
+    [
+      20,
+      51,
+      2,
+      2,
+      21,
+      3
+    ],
+    [
+      0,
+      5,
+      35,
+      0,
+      3,
+      3
+    ],
+    [
+      0,
+      0,
+      2,
+      2,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      27
+    ]
+  ]
+}

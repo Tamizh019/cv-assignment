@@ -1,0 +1,7 @@
+numpy==2.3.5
+opencv-python==4.13.0.92
+pandas==3.0.1
+scikit-learn==1.8.0
+torch==2.11.0
+torchvision==0.26.0
+ultralytics==8.4.242
