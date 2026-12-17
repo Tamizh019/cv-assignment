@@ -2,6 +2,8 @@
 
 Pipeline that detects vehicles (`car`, `motorcycle`, `bicycle`, `bus`, `truck`), tracks them with persistent IDs across frames, and estimates ground speed in km/h from fixed-camera traffic video.
 
+GitHub Repository: https://github.com/Tamizh019/cv-assignment/tree/main/vehicle-tracking
+
 ## Setup and Usage
 
 ```bash

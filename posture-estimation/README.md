@@ -2,6 +2,8 @@
 
 End-to-end pipeline that detects people in a video, estimates 17 COCO keypoints using `yolov8n-pose`, tracks them across frames, and classifies each person's posture into one of five classes (`Standing`, `Sitting`, `Lying down`, `Bending`, `Squatting / Crouching`) or `Unknown`.
 
+GitHub Repository: https://github.com/Tamizh019/cv-assignment/tree/main/posture-estimation
+
 ## Input Video and Sources
 
 `data/input.mp4` (53.03 seconds, 1280x720, 30 fps) was assembled by trimming and joining three free-to-use clips from Wikimedia Commons:
